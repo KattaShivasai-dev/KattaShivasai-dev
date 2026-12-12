@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Shiva Sai 👋
 
-<!--
-**KattaShivasai-dev/KattaShivasai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Undergraduate | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate passionate about software development, problem-solving, and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Java and Web Development.
+- 💻 Exploring Data Structures and Algorithms.
+- 🚀 Interested in building real-world applications.
+- 🎯 Working towards becoming a better software developer.
+
+### 🛠️ Technologies I'm Learning
+
+- **Languages:** Java, JavaScript
+- **Web Development:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+- **Currently Exploring:** SQL, DBMS
+
+### 📌 Projects
+
+More projects coming soon!
+
+### 📫 Connect With Me
+
+- GitHub: [@KattaShivasai-dev](https://github.com/KattaShivasai-dev)
+-
